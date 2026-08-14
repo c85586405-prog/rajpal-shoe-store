@@ -1,0 +1,6 @@
+{
+  "name": "New Rajpal Shoe Co.",
+  "description": "Leading shoe & footwear retail store in Dampier Nagar, Mathura offering men's, women's, kids' footwear, branded sports shoes, formals, and comfortable slippers with a 4.7-star rating.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
